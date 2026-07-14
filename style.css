@@ -1,0 +1,19 @@
+body {
+    background-color: rgb(209, 255, 202);
+    font-family: sans-serif;
+}
+
+td {
+    /* background-color: rgb(145, 20, 20); */
+}
+
+p {
+    font-size: 17px;
+    color: Black;
+}
+
+h1 {
+    font-size: 25px;
+    text-decoration: underline;
+    color: Black;
+}
